@@ -40,7 +40,10 @@ Opções de configuração para o Split.
 | Fonte de Dados | Store View | Configurar nessa sessão/Configurar apartir de outros módulo. |
 | Opções para Sub Vendedores | Store View/Configurar nessa sessão | Dados para a realização do Split. |
 
-Você deve configurar a "Fonte de Dados" como Configurar a partir de outros módulos
+Você deve configurar a "Fonte de Dados" como Configurar a partir de outros módulos.
+
+### Configurações de Regras de Negócio.
+
 ![Image](https://github.com/user-attachments/assets/38872799-c0d6-4eaf-869e-e5b87433e4a1)
 
 | Campo | Visão | Descrição |
