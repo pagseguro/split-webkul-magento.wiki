@@ -42,3 +42,10 @@ Opções de configuração para o Split.
 
 Você deve configurar a "Fonte de Dados" como Configurar a partir de outros módulos
 ![Image](https://github.com/user-attachments/assets/38872799-c0d6-4eaf-869e-e5b87433e4a1)
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| App Client Id | Store View | Id do seu APP. |
+| App Redirect Uri | Store View | Uri do seu APP. |
+| Set Liable in Seller | Store View | Define se os dados do seller será comunicado ao emissor do cartão. |
+| Set Charge Back in Seller | Store View | Define se o seller é o responsável pelo charge back. |
