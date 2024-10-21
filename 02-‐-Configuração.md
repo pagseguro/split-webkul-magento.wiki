@@ -41,5 +41,4 @@ Opções de configuração para o Split.
 | Opções para Sub Vendedores | Store View/Configurar nessa sessão | Dados para a realização do Split. |
 
 Você deve configurar a "Fonte de Dados" como Configurar a partir de outros módulos
-
-![image](https://github.com/elisei/webkul-pagbank-dev/assets/1786389/aa3b67c1-b427-4da0-ad1b-fe62ea83cd58)
+![Image](https://github.com/user-attachments/assets/38872799-c0d6-4eaf-869e-e5b87433e4a1)
